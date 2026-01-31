@@ -1,0 +1,8 @@
+{
+  "name": "LifeGuru Creative Studio",
+  "description": "A high-end design platform for generating devotional ad creatives and videos for the Sarva Rog Nivaran Chadhava campaign at Maha Mrityunjaya Mandir.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
